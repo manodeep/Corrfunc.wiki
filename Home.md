@@ -6,7 +6,7 @@ Currently, two new features are under development:
 
 # Pair-wise velocity statistics
 
-* Development Lead: Antonio Bibbiano
+* Development Lead: Antonio Bibiano
 * Development Stage: Complete
 * Tests: None
 * Merged: No
