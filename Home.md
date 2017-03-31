@@ -14,6 +14,14 @@ Currently, two new features are under development:
 # Weighted correlation functions (for all correlation functions). 
 
 * Development Lead: Lehman Garrison and Manodeep Sinha
-* Development Status: Code design
+* Development Status: Complete
+* Tests: Yes
+* Merged: Yes
+
+# Redshift-space correlation function \xi(s, mu)
+
+* Development Lead: Manodeep Sinha
+* Development Status: In-progress
 * Tests: None
 * Merged: No
+
