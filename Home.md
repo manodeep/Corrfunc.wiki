@@ -11,13 +11,6 @@ Currently, two new features are under development:
 * Tests: None
 * Merged: No
 
-# Weighted correlation functions (for all correlation functions). 
-
-* Development Lead: Lehman Garrison and Manodeep Sinha
-* Development Status: Complete
-* Tests: Yes
-* Merged: Yes
-
 # Redshift-space correlation function \xi(s, mu)
 
 * Development Lead: Manodeep Sinha
@@ -25,3 +18,11 @@ Currently, two new features are under development:
 * Tests: None
 * Merged: No
 
+## Features that are complete:
+
+# Weighted correlation functions:
+
+* Development Lead: Lehman Garrison and Manodeep Sinha
+* Development Status: Complete
+* Tests: Yes
+* Merged: Yes
